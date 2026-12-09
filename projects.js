@@ -38,7 +38,10 @@ const projects = [
     contribution: 'Настроил Google Таблицу, опубликовал сайт и подключил Telegram-бота. Исправил ошибку с файлом Index и проверил синхронизацию в обе стороны.',
     image: { src: 'materials/screenshots/04-smart-tracker.png', alt: 'Форма добавления, список и раздел статистики веб-версии Smart Tracker' },
     extraImage: { src: 'materials/screenshots/04-smart-tracker-telegram.png', alt: 'Ответы Telegram-бота Smart Tracker до и после отметки привычки' },
-    links: [{ label: 'Код на GitHub', href: 'https://github.com/flintyyy262/telegram_bot' }],
+    links: [
+      { label: 'Открыть трекер', href: 'https://script.google.com/macros/s/AKfycbx6hqA3c7Hq4gkvZbAmehkBqjNnOsnyHeO9UnOvTheMWA3l7uRFtiyeN3ALssymv0Y/exec' },
+      { label: 'Код на GitHub', href: 'https://github.com/flintyyy262/telegram_bot' }
+    ],
     run: 'Создай Google Таблицу, открой Apps Script, вставь Code.gs и создай HTML-файл Index. Запусти setupProject, опубликуй Web App и добавь TELEGRAM_TOKEN и WEB_APP_URL в Script Properties. Запусти setTelegramWebhook. Настройка выполняется в Google Apps Script.'
   },
   {
