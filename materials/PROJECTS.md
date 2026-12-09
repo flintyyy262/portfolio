@@ -13,6 +13,8 @@
 
 ## 01. Мой первый сайт
 
+- Демо: https://flintyyy262.github.io/my-first-site/
+
 - Технологии: HTML, CSS, JavaScript, AI Coding.
 - Чему научился: создавать сайт с помощью ИИ, менять его оформление, проверять мобильную версию и публиковать сайт на GitHub Pages.
 - Что изменил сам: Изменил описание о себе и цвет акцента, добавил карточку про мобильные игры и сделал кнопку перехода к проектам кликабельной.
@@ -20,17 +22,24 @@
 
 ## 02. Браузерная игра
 
+- Демо: https://flintyyy262.github.io/browser_game
+
 - Технологии: HTML, CSS, JavaScript (логика, функции и события).
 - Чему научился: понял, из чего состоит простая браузерная игра и как в её коде работают переменные и функции.
 - Что изменил сам: Сбалансировал гравитацию и скорость, изменил оформление игры и добавил звук при нажатии пробела.
 
 ## 03. Habit RPG
 
+- Демо: https://flintyyy262.github.io/habbit_tracker
+
 - Технологии: HTML, CSS, JavaScript, JSON, localStorage.
 - Чему научился: хранить состояние приложения в браузере и показывать количество выполненных привычек и прогресс.
 - Что изменил сам: Поменял название и его цвет, добавил счётчик выполненных привычек и отображение прогресса.
 
 ## 04. Telegram Smart Tracker + Tasks
+
+- Трекер: https://script.google.com/macros/s/AKfycbx6hqA3c7Hq4gkvZbAmehkBqjNnOsnyHeO9UnOvTheMWA3l7uRFtiyeN3ALssymv0Y/exec
+- Страница проекта и код: https://flintyyy262.github.io/telegram_bot/
 
 - Технологии: Google Apps Script, Google Sheets, HTML, CSS, JavaScript, Telegram Bot API и webhook.
 - Чему научился: публиковать сайт из Apps Script и подключать Telegram-бота через webhook. Понял, как сайт и бот читают данные одной таблицы.

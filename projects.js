@@ -7,7 +7,7 @@ const projects = [
     learned: 'Создавать сайт с помощью ИИ, менять его оформление, проверять мобильную версию и публиковать сайт на GitHub Pages.',
     contribution: 'Изменил описание о себе и цвет акцента, добавил карточку про мобильные игры и сделал кнопку перехода к проектам кликабельной.',
     image: { src: 'materials/screenshots/01-first-site.png', alt: 'Главный экран первой версии персонального сайта с именем и кнопкой проектов' },
-    links: []
+    links: [{ label: 'Открыть сайт', href: 'https://flintyyy262.github.io/my-first-site/' }]
   },
   {
     id: 'browser-game',
@@ -17,7 +17,7 @@ const projects = [
     learned: 'Понял, из чего состоит простая браузерная игра и как в её коде работают переменные и функции.',
     contribution: 'Сбалансировал гравитацию и скорость, изменил оформление игры и добавил звук при нажатии пробела.',
     image: { src: 'materials/screenshots/02-browser-game.png', alt: 'Игровое поле с птицей и зелёными препятствиями' },
-    links: []
+    links: [{ label: 'Играть', href: 'https://flintyyy262.github.io/browser_game' }]
   },
   {
     id: 'habit-rpg',
@@ -27,7 +27,7 @@ const projects = [
     learned: 'Хранить состояние приложения в браузере и показывать количество выполненных привычек и прогресс.',
     contribution: 'Поменял название и его цвет, добавил счётчик выполненных привычек и отображение прогресса.',
     image: { src: 'materials/screenshots/03-habit-rpg.png', alt: 'Список привычек и панель прогресса Habit RPG' },
-    links: []
+    links: [{ label: 'Открыть Habit RPG', href: 'https://flintyyy262.github.io/habbit_tracker' }]
   },
   {
     id: 'smart-tracker',
@@ -40,7 +40,7 @@ const projects = [
     extraImage: { src: 'materials/screenshots/04-smart-tracker-telegram.png', alt: 'Ответы Telegram-бота Smart Tracker до и после отметки привычки' },
     links: [
       { label: 'Открыть трекер', href: 'https://script.google.com/macros/s/AKfycbx6hqA3c7Hq4gkvZbAmehkBqjNnOsnyHeO9UnOvTheMWA3l7uRFtiyeN3ALssymv0Y/exec' },
-      { label: 'Код на GitHub', href: 'https://github.com/flintyyy262/telegram_bot' }
+      { label: 'Страница проекта и код', href: 'https://flintyyy262.github.io/telegram_bot/' }
     ],
     run: 'Создай Google Таблицу, открой Apps Script, вставь Code.gs и создай HTML-файл Index. Запусти setupProject, опубликуй Web App и добавь TELEGRAM_TOKEN и WEB_APP_URL в Script Properties. Запусти setTelegramWebhook. Настройка выполняется в Google Apps Script.'
   },
