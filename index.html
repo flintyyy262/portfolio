@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="ru" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Портфолио Брылёва Максима и пять учебных проектов курса AI Level UP.">
+  <title>Брылёв Максим — Portfolio 2.0</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="theme.js"></script>
+  <script src="projects.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К основному содержимому</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">МБ</span> Брылёв Максим</a>
+      <nav class="site-nav" aria-label="Разделы портфолио">
+        <a href="#about">Обо мне</a>
+        <a href="#skills">Навыки</a>
+        <a href="#projects">Проекты</a>
+        <a href="#journey">Мой путь</a>
+        <a href="#links">Ссылки</a>
+      </nav>
+      <button class="theme-button" type="button" aria-pressed="false" aria-label="Тёмная тема" hidden>
+        <span class="theme-icon" aria-hidden="true"></span><span class="theme-label">Тема</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero shell" aria-labelledby="name">
+      <div class="hero-copy">
+        <h1 id="name">Максим Брылёв</h1>
+        <p class="hero-role">Начинающий разработчик</p>
+        <p class="lede">Учусь программировать и создавать приложения с помощью ИИ. Здесь пять моих работ — от первого сайта до приложения с внешним API.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Смотреть проекты</a>
+          <a class="button button-secondary" href="#journey">Мой путь</a>
+        </div>
+      </div>
+      <figure class="hero-project">
+        <img src="materials/screenshots/05-moviematch.png" alt="Экран MovieMatch с выбором настроения и подборкой фильмов" width="1000" height="488">
+        <figcaption><span>MovieMatch</span><span>Python · Streamlit · TMDB API</span></figcaption>
+      </figure>
+    </section>
+
+    <section class="shell intro-grid" id="about" aria-labelledby="about-title">
+      <div class="about-block">
+        <span class="profile-mark" role="img" aria-label="Аватар с инициалами Максима Брылёва">МБ</span>
+        <div>
+          <h2 id="about-title">Обо мне</h2>
+          <p>Я учусь на курсе AI Level UP в ИСПО Ставропольского ГАУ. Разбираюсь в веб-разработке, работе с данными и подключении внешних API.</p>
+        </div>
+      </div>
+      <div id="skills">
+        <h2 id="skills-title">Навыки</h2>
+        <ul class="tags" aria-labelledby="skills-title">
+          <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Python</li>
+          <li>Google Apps Script</li><li>Google Sheets</li><li>Telegram Bot API</li>
+          <li>REST API</li><li>JSON</li><li>Streamlit</li><li>GitHub Pages</li><li>AI Coding</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="shell section" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <h2 id="projects-title">Мои проекты</h2>
+        <div class="filter" hidden>
+          <label for="tech-filter">Технология</label>
+          <select id="tech-filter"><option value="">Все технологии</option></select>
+        </div>
+      </div>
+      <p class="project-count" role="status"></p>
+      <div class="project-grid"></div>
+      <noscript><p>Включите JavaScript, чтобы увидеть карточки проектов.</p></noscript>
+    </section>
+
+    <section class="shell section journey" id="journey" aria-labelledby="journey-title">
+      <div>
+        <h2 id="journey-title">Мой путь</h2>
+        <ol class="timeline">
+          <li><strong>Сайт и браузерная игра</strong><span>Первые работы с HTML, CSS и JavaScript.</span></li>
+          <li><strong>Habit RPG</strong><span>Хранение состояния и данных прямо в браузере.</span></li>
+          <li><strong>Telegram Smart Tracker + Tasks</strong><span>Одна таблица для сайта и Telegram-бота.</span></li>
+          <li><strong>MovieMatch</strong><span>Внешний API, параметры запросов и обработка ошибок.</span></li>
+        </ol>
+      </div>
+      <div class="comparison">
+        <h3>До / После</h3>
+        <div class="comparison-buttons" role="group" aria-label="Версия сайта" hidden>
+          <button type="button" data-version="before" aria-pressed="true" aria-controls="comparison-before">До</button>
+          <button type="button" data-version="after" aria-pressed="false" aria-controls="comparison-after">После</button>
+        </div>
+        <div id="comparison-before">
+          <p>Первый сайт был короткой визиткой с одной карточкой проекта.</p>
+          <a href="old-site/index.html">Открыть первую версию сайта</a>
+        </div>
+        <div id="comparison-after">
+          <p>В портфолио пять проектов с технологиями, скриншотами и описанием. Карточки можно отфильтровать по стеку.</p>
+          <a href="#projects">Перейти к карточкам</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="shell closing-grid section">
+      <section id="goals" aria-labelledby="goals-title">
+        <h2 id="goals-title">Следующие цели</h2>
+        <ol class="goals-list">
+          <li>Продолжать изучать возможности ИИ.</li>
+          <li>Улучшать навыки работы с ИИ.</li>
+          <li>Создать приложение с ИИ для подготовки к занятиям.</li>
+        </ol>
+      </section>
+      <section id="links" aria-labelledby="links-title">
+        <h2 id="links-title">Мои ссылки</h2>
+        <ul class="link-list">
+          <li><a href="https://github.com/flintyyy262" target="_blank" rel="noopener">Профиль GitHub</a></li>
+          <li><a href="https://github.com/flintyyy262/portfolio" target="_blank" rel="noopener">Репозиторий портфолио</a></li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-layout"><p>Брылёв Максим · Portfolio 2.0</p><a href="#top">К началу страницы</a></div>
+  </footer>
+  <button class="back-to-top" type="button" hidden>Наверх</button>
+
+  <template id="project-template">
+    <article class="project-card">
+      <div class="project-media"></div>
+      <div class="project-body">
+        <h3 class="project-title"></h3>
+        <p class="project-description"></p>
+        <ul class="tags project-tech" aria-label="Технологии проекта"></ul>
+        <dl class="project-facts">
+          <div><dt>Чему научился</dt><dd class="project-learning"></dd></div>
+          <div><dt>Что изменил сам</dt><dd class="project-contribution"></dd></div>
+        </dl>
+        <div class="project-links" hidden></div>
+      </div>
+    </article>
+  </template>
+</body>
+</html>
+
